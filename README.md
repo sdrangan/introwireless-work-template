@@ -1,0 +1,34 @@
+# Introduction to Wireless Communications: your work
+
+Start here to do the course's questions and labs in your own files, with Claude or with any editor. The portal grades them, as it
+does on [its page](https://llmgrader-e6o7.onrender.com/c/introwireless).
+
+## 1. Make your own private copy
+
+1. Select **Use this template → Create a new repository**, at the top of this page on GitHub.
+2. Name it `introwireless-work`, and choose **Private**. Your answers will be in it.
+
+**Don't fork it.** A fork of a public repository can't be private. Without a GitHub account, select **Code → Download ZIP** instead,
+and work in that folder.
+
+## 2. Open it in Claude Code
+
+- **On your computer:** clone your copy, and open its folder.
+- **In the cloud:** open [claude.ai/code](https://claude.ai/code), and choose your copy.
+
+Then say, for example:
+
+> I would like to start the unit 1 problems.
+
+> Which is the first required problem?
+
+> Before we grade it, what do you think of my answer?
+
+> OK, grade it.
+
+> We are done. Make the submission.
+
+You need your own API key from OpenAI or Anthropic for the grades. Claude asks for it when it is needed. **Never paste a key into the
+chat.** The [guide](https://sdrangan.github.io/llmgrader/docs/student/claude.html) has the details, and how to do the same without Claude.
+
+**Follow the course's rules on using AI.** The course's materials are in [introwireless](https://github.com/sdrangan/introwireless).

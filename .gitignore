@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Never put a key in this repository. Save it with: llmgrader_work set_key
+.env
+
+.claude/settings.local.json
+.DS_Store

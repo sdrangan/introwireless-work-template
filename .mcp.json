@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "introwireless": {
+      "type": "http",
+      "url": "https://llmgrader-e6o7.onrender.com/mcp"
+    }
+  }
+}

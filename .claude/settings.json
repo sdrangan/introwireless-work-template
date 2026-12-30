@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(llmgrader_work units)",
+      "Bash(llmgrader_work units *)",
+      "Bash(llmgrader_work start *)",
+      "Bash(llmgrader_work check *)",
+      "Bash(llmgrader_work grade * --dry-run)",
+      "Bash(llmgrader_work copy_grades *)",
+      "Bash(llmgrader_work submit *)",
+      "Bash(llmgrader_work set_key)",
+      "PowerShell(llmgrader_work units)",
+      "PowerShell(llmgrader_work units *)",
+      "PowerShell(llmgrader_work start *)",
+      "PowerShell(llmgrader_work check *)",
+      "PowerShell(llmgrader_work grade * --dry-run)",
+      "PowerShell(llmgrader_work copy_grades *)",
+      "PowerShell(llmgrader_work submit *)",
+      "PowerShell(llmgrader_work set_key)"
+    ],
+    "ask": [
+      "Bash(llmgrader_work copy_grades * --yes)",
+      "Bash(llmgrader_work submit * --yes)",
+      "PowerShell(llmgrader_work copy_grades * --yes)",
+      "PowerShell(llmgrader_work submit * --yes)"
+    ],
+    "deny": [
+      "Read(~/.llmgrader/**)"
+    ]
+  }
+}
