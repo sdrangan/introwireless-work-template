@@ -1,0 +1,40 @@
+{
+    // F5 in VS Code. Open one of a lab's files first, such as antenna.py.
+    // How to use it: https://sdrangan.github.io/introwireless/docs/getting_started/debug.html
+    //
+    // Both use the class's Python, in the folder .venv beside this repository. To use the one that you
+    // chose with "Python: Select Interpreter", delete the lines windows, osx and linux.
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Lab: run up to a step",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${fileDirname}/lab_build.py",
+            "cwd": "${fileDirname}",
+            "args": ["--debug", "--through", "${input:step}"],
+            "console": "integratedTerminal",
+            "windows": { "python": "${workspaceFolder}/../.venv/Scripts/python.exe" },
+            "osx": { "python": "${workspaceFolder}/../.venv/bin/python" },
+            "linux": { "python": "${workspaceFolder}/../.venv/bin/python" }
+        },
+        {
+            "name": "Python: the open file",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "cwd": "${fileDirname}",
+            "console": "integratedTerminal",
+            "windows": { "python": "${workspaceFolder}/../.venv/Scripts/python.exe" },
+            "osx": { "python": "${workspaceFolder}/../.venv/bin/python" },
+            "linux": { "python": "${workspaceFolder}/../.venv/bin/python" }
+        }
+    ],
+    "inputs": [
+        {
+            "id": "step",
+            "type": "promptString",
+            "description": "Run the lab up to which step? For example: read. To see the names: python lab_build.py --list"
+        }
+    ]
+}
