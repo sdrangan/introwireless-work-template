@@ -6,9 +6,9 @@ does on [its page](https://llmgrader-e6o7.onrender.com/c/introwireless).
 ## 1. Make your own private copy
 
 1. Select **Use this template → Create a new repository**, at the top of this page on GitHub.
-2. Name it `introwireless-work`, and choose **Private**. Your answers will be in it.
+2. Name it `introwireless-work`, and choose **Private**. We recommend it, since your answers and grades will be in it, but it is up to you.
 
-**Don't fork it.** A fork of a public repository can't be private. Without a GitHub account, select **Code → Download ZIP** instead,
+**Don't fork it.** A fork of a public repository is always public. Without a GitHub account, select **Code → Download ZIP** instead,
 and work in that folder.
 
 ## 2. Open it in your agent
